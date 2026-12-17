@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f26"/><stop offset="1" stop-color="#1a1608"/></linearGradient>
+<linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2140"/><stop offset="1" stop-color="#131833"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<circle cx="700" cy="60" r="240" fill="#facc15" opacity=".12"/>
+<circle cx="80" cy="470" r="220" fill="#f59e0b" opacity=".1"/>
+<g filter="url(#sh)">
+<rect x="70" y="60" width="500" height="360" rx="20" fill="url(#card)" stroke="#fff" stroke-opacity=".1"/>
+<rect x="70" y="60" width="500" height="40" rx="20" fill="#0d1226"/><rect x="70" y="84" width="500" height="16" fill="#0d1226"/>
+<circle cx="94" cy="80" r="5" fill="#ef4444"/><circle cx="112" cy="80" r="5" fill="#facc15"/><circle cx="130" cy="80" r="5" fill="#22c55e"/>
+<rect x="160" y="71" width="260" height="18" rx="9" fill="#fff" fill-opacity=".07"/>
+<!-- product grid -->
+<g>
+<rect x="95" y="122" width="140" height="130" rx="12" fill="#0f1430" stroke="#fff" stroke-opacity=".08"/>
+<rect x="255" y="122" width="140" height="130" rx="12" fill="#0f1430" stroke="#fff" stroke-opacity=".08"/>
+<rect x="415" y="122" width="130" height="130" rx="12" fill="#0f1430" stroke="#fff" stroke-opacity=".08"/>
+<rect x="95" y="268" width="140" height="130" rx="12" fill="#0f1430" stroke="#fff" stroke-opacity=".08"/>
+<rect x="255" y="268" width="140" height="130" rx="12" fill="#0f1430" stroke="url(#gold)" stroke-width="2"/>
+<rect x="415" y="268" width="130" height="130" rx="12" fill="#0f1430" stroke="#fff" stroke-opacity=".08"/>
+</g>
+<!-- products: bottle, box, headphones, mug, backpack, lamp -->
+<rect x="150" y="150" width="30" height="62" rx="8" fill="#38bdf8"/><rect x="157" y="140" width="16" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="297" y="156" width="56" height="52" rx="6" fill="#fb923c"/><path d="M297 170h56" stroke="#7c2d12" stroke-width="3"/><rect x="319" y="156" width="12" height="52" fill="#fed7aa"/>
+<path d="M443 205v-18a22 22 0 0 1 44 0v18" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/><rect x="436" y="196" width="14" height="26" rx="6" fill="#a78bfa"/><rect x="480" y="196" width="14" height="26" rx="6" fill="#a78bfa"/>
+<rect x="140" y="304" width="50" height="58" rx="8" fill="#f87171"/><path d="M190 318c18 0 18 28 0 28" fill="none" stroke="#f87171" stroke-width="7"/>
+<rect x="294" y="300" width="64" height="66" rx="14" fill="url(#gold)"/><rect x="310" y="284" width="32" height="20" rx="8" fill="none" stroke="#f59e0b" stroke-width="5"/><rect x="306" y="326" width="40" height="22" rx="5" fill="#92400e" opacity=".5"/>
+<path d="M455 366l22-48h14l-8 48z" fill="#34d399"/><circle cx="486" cy="312" r="16" fill="#fde047"/>
+<!-- tags -->
+<rect x="268" y="376" width="112" height="14" rx="7" fill="#22c55e" opacity=".9"/><text x="324" y="387" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#052e16" text-anchor="middle">LOW COMPETITION</text>
+</g>
+<!-- analytics panel -->
+<g filter="url(#sh)">
+<rect x="520" y="130" width="230" height="250" rx="18" fill="#10152e" stroke="url(#gold)" stroke-opacity=".6"/>
+<text x="540" y="162" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Market Analysis</text>
+<text x="540" y="190" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Demand</text><rect x="540" y="198" width="190" height="9" rx="4.5" fill="#fff" fill-opacity=".1"/><rect x="540" y="198" width="165" height="9" rx="4.5" fill="url(#gold)"/>
+<text x="540" y="230" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Competition</text><rect x="540" y="238" width="190" height="9" rx="4.5" fill="#fff" fill-opacity=".1"/><rect x="540" y="238" width="70" height="9" rx="4.5" fill="#22c55e"/>
+<text x="540" y="270" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Profit margin</text><rect x="540" y="278" width="190" height="9" rx="4.5" fill="#fff" fill-opacity=".1"/><rect x="540" y="278" width="130" height="9" rx="4.5" fill="url(#gold)"/>
+<polyline points="540,350 575,332 610,340 645,312 680,318 715,292" fill="none" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="715" cy="292" r="5" fill="#fde047"/>
+</g>
+<!-- magnifier -->
+<g filter="url(#sh)">
+<circle cx="372" cy="318" r="88" fill="url(#lens)" stroke="url(#gold)" stroke-width="10"/>
+<path d="M436 382l62 62" stroke="url(#gold)" stroke-width="18" stroke-linecap="round"/>
+<path d="M318 276a68 68 0 0 1 52-24" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/>
+</g>
+</svg>
