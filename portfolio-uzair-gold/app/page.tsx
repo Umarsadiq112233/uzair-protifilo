@@ -7,6 +7,8 @@ import ScrollProgress from '@/components/ScrollProgress';
 
 // Below-the-fold sections are code-split into separate chunks.
 const Skills = dynamic(() => import('@/components/Skills'));
+const Stats = dynamic(() => import('@/components/Stats'));
+const Portfolio = dynamic(() => import('@/components/Portfolio'));
 const Projects = dynamic(() => import('@/components/Projects'));
 const Experience = dynamic(() => import('@/components/Experience'));
 const Services = dynamic(() => import('@/components/Services'));
@@ -23,8 +25,10 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <Stats />
         <Skills />
         <Projects />
+        <Portfolio />
         <Experience />
         <Services />
         <Testimonials />

@@ -1,16 +1,12 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import Image from 'next/image';
-import { ArrowRight, Download, MapPin, Briefcase, Layers, MousePointerClick, Search } from 'lucide-react';
+import { ArrowRight, MapPin, Briefcase, Layers, MousePointerClick, Search } from 'lucide-react';
 import Magnetic from './Magnetic';
-import Typing from './Typing';
 import Counter from './Counter';
 import { FaAmazon } from 'react-icons/fa';
 import { photo } from '@/lib/photo';
-import { roles, site } from '@/lib/data';
+import { expertise, site } from '@/lib/data';
 
 const delay = (s: number) => ({ animationDelay: `${s}s` });
-const hasCv = fs.existsSync(path.join(process.cwd(), 'public', site.cvFile));
 
 export default function Hero() {
   return (
@@ -30,20 +26,20 @@ export default function Hero() {
               <span className="gradient-text inline-block bg-[length:200%_auto] [animation:wordIn_.8s_cubic-bezier(.22,1,.36,1)_1s_both,gradientX_6s_ease_infinite]">Uzair</span>
             </span>
             <span className="mt-2 block min-h-[1.3em] text-xl font-semibold text-slate-200 sm:text-3xl">
-              <Typing words={roles} />
+              <span className="gradient-text">Amazon Private Label &amp; PPC Specialist</span>
             </span>
           </h1>
-          <p className="mt-5 max-w-lg animate-fade-up text-base leading-relaxed text-slate-400 sm:text-lg" style={delay(1.2)}>
-            I help brands scale on Amazon with product research, listing SEO and PPC strategy that turn data into growth.
+          <p className="mt-5 max-w-xl animate-fade-up text-base leading-relaxed text-slate-400 sm:text-lg" style={delay(1.2)}>
+            I help brands grow on Amazon through strategic private label management, PPC campaign optimization, listing SEO, and data-driven brand growth strategies.
           </p>
           <div className="mt-8 flex animate-fade-up flex-wrap items-center gap-4" style={delay(1.35)}>
             <Magnetic href="#contact" className="btn-primary">Hire Me <ArrowRight size={16} /></Magnetic>
-            {hasCv ? (
-              <Magnetic href={`/${site.cvFile}`} className="btn-ghost"><Download size={16} /> Download CV</Magnetic>
-            ) : (
-              <Magnetic href="#projects" className="btn-ghost">View Projects</Magnetic>
-            )}
+            <Magnetic href="#portfolio" className="btn-ghost">View Projects</Magnetic>
           </div>
+
+          <ul className="mt-8 flex animate-fade-up flex-wrap gap-2" style={delay(1.45)} aria-label="Main expertise">
+            {expertise.map((e) => <li key={e} className="rounded-full border border-brand-gold/30 bg-brand-gold/10 px-3 py-1 text-xs font-medium text-brand-gold sm:text-sm">{e}</li>)}
+          </ul>
 
           <dl className="mt-10 flex animate-fade-up flex-wrap items-center gap-x-8 gap-y-4 text-sm" style={delay(1.5)}>
             <div className="flex items-center gap-3">
@@ -67,7 +63,7 @@ export default function Hero() {
           <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] border border-brand-gold/30 bg-gradient-to-b from-[#141a36] to-[#0b0f24]">
             <div className="absolute left-1/2 top-[14%] h-[62%] w-[78%] -translate-x-1/2 rounded-full bg-gradient-to-b from-brand-gold/40 to-brand-amber/10 blur-[2px]" aria-hidden />
             <div className="absolute left-1/2 top-[14%] h-[62%] w-[78%] -translate-x-1/2 rounded-full border border-brand-gold/40" aria-hidden />
-            <Image src={photo.src} alt="Muhammad Uzair, Amazon FBA specialist" fill priority unoptimized={photo.isPlaceholder} sizes="(min-width:1024px) 400px, 80vw" className="object-contain object-bottom" />
+            <Image src={photo.src} alt="Muhammad Uzair, Amazon Private Label & PPC Specialist" fill priority unoptimized={photo.isPlaceholder} sizes="(min-width:1024px) 400px, 80vw" className="object-contain object-bottom" />
           </div>
           {[
             { I: FaAmazon, label: 'Amazon', c: 'text-[#ff9900]', pos: '-right-3 top-10 sm:-right-8', d: '0s' },

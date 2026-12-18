@@ -1,9 +1,10 @@
 export const site = {
   name: 'Muhammad Uzair',
-  title: 'Amazon FBA Guru',
-  headline: 'Product Research, Listing SEO & PPC Strategist | Helping Brands Scale on Amazon',
+  title: 'Amazon Private Label & PPC Specialist',
+  brand: 'Uzair',
+  headline: 'Amazon Private Label & PPC Specialist',
   description:
-    'Muhammad Uzair is an Amazon FBA expert from Peshawar, Pakistan with 3 years of experience in product research, listing SEO, PPC management and China sourcing, helping brands scale on Amazon across multiple marketplaces.',
+    'Muhammad Uzair is an Amazon Private Label & PPC Specialist helping brands grow on Amazon through strategic private label management, PPC campaign optimization, listing SEO, and data-driven brand growth strategies.',
   location: 'Peshawar, Khyber Pakhtunkhwa, Pakistan',
   // Set NEXT_PUBLIC_SITE_URL to your real domain when you deploy.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
@@ -21,17 +22,18 @@ export const navLinks = [
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
+  { id: 'portfolio', label: 'Portfolio' },
   { id: 'experience', label: 'Experience' },
   { id: 'services', label: 'Services' },
   { id: 'testimonials', label: 'Testimonials' },
   { id: 'contact', label: 'Contact' },
 ];
 
-export const roles = [
-  'Amazon FBA Guru',
-  'Product Research Expert',
-  'Listing SEO Specialist',
-  'PPC Strategist',
+export const expertise = [
+  'Amazon Private Label & Brand Growth',
+  'PPC Campaign Management',
+  'Listing Optimization & SEO',
+  'PPC Campaign Auditing',
 ];
 
 export const skillTiles: { name: string; sub: string; level: number; image?: string; brand?: 'amazon' | 'alibaba' }[] = [
@@ -122,4 +124,13 @@ export const testimonials = [
   { quote: 'Replace this with a real quote from a client about your product research or listing results.', name: 'Client name', role: 'Amazon seller' },
   { quote: 'Add feedback about your PPC management and communication here.', name: 'Client name', role: 'Brand owner' },
   { quote: 'Add feedback about your sourcing or full account management here.', name: 'Client name', role: 'Amazon seller' },
+];
+
+// Achievement counters. Only enter real, verifiable numbers; leave `null` to show "—" until you have one.
+// "Products Launched" is calculated automatically from lib/portfolio.ts.
+export const stats: { key: string; label: string; value: number | null; suffix?: string }[] = [
+  { key: 'students', label: 'Students Trained', value: null },
+  { key: 'projects', label: 'Projects Completed', value: null },
+  { key: 'launched', label: 'Products Launched', value: null },
+  { key: 'reviews', label: 'Positive Client Reviews', value: null },
 ];

@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="pointer-events-none absolute -bottom-24 -right-24 h-64 w-64 rounded-full bg-brand-amber/25 blur-[90px]" aria-hidden />
       <Reveal>
         <div className="container-x flex flex-col items-center justify-between gap-7 lg:flex-row">
-          <Logo tagline="Research. Optimize. Scale." />
+          <Logo tagline="Launch. Advertise. Scale." />
           <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-slate-400">
             {navLinks.map((l) => (
               <a key={l.id} href={`#${l.id}`} className="relative transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-brand-gold after:transition-all hover:text-white hover:after:w-full">{l.label}</a>

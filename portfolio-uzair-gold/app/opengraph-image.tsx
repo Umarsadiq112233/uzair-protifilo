@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Muhammad Uzair – Amazon FBA Guru';
+export const alt = 'Muhammad Uzair – Amazon Private Label & PPC Specialist';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -15,8 +15,8 @@ export default function OG() {
       >
         <div style={{ fontSize: 28, color: '#facc15', letterSpacing: 6 }}>PORTFOLIO</div>
         <div style={{ fontSize: 96, fontWeight: 800, marginTop: 20 }}>Muhammad Uzair</div>
-        <div style={{ fontSize: 44, marginTop: 10, color: '#a78bfa' }}>Amazon FBA Guru</div>
-        <div style={{ fontSize: 28, marginTop: 40, color: '#94a3b8' }}>Product Research · Listing SEO · PPC · China Sourcing</div>
+        <div style={{ fontSize: 40, marginTop: 10, color: '#facc15' }}>Amazon Private Label & PPC Specialist</div>
+        <div style={{ fontSize: 28, marginTop: 40, color: '#94a3b8' }}>Private Label · PPC · Listing SEO · PPC Auditing</div>
       </div>
     ),
     size,

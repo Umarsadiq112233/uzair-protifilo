@@ -9,9 +9,9 @@ const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', 
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | ${site.title}, Product Research, Listing SEO & PPC`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | ${site.title}`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ['Muhammad Uzair', 'Amazon FBA', 'Amazon Product Research', 'Listing SEO', 'Amazon PPC', 'China Sourcing', 'A+ Content', 'Amazon Consultant', 'Peshawar', 'Pakistan'],
+  keywords: ['Muhammad Uzair', 'Amazon Private Label', 'Amazon PPC', 'PPC Campaign Auditing', 'Listing Optimization', 'Amazon SEO', 'Brand Growth', 'Amazon Consultant'],
   authors: [{ name: site.name, url: site.url }],
   alternates: { canonical: '/' },
   openGraph: {
@@ -36,7 +36,7 @@ const jsonLd = {
   url: site.url,
   address: { '@type': 'PostalAddress', addressLocality: 'Peshawar', addressRegion: 'Khyber Pakhtunkhwa', addressCountry: 'PK' },
   sameAs: [site.linkedin],
-  knowsAbout: ['Amazon FBA', 'Product Research', 'Amazon SEO', 'PPC', 'Product Sourcing'],
+  knowsAbout: ['Amazon Private Label', 'PPC Campaign Management', 'Listing Optimization', 'Amazon SEO', 'PPC Auditing'],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

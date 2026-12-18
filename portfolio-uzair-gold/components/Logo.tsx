@@ -10,10 +10,10 @@ export default function Logo({ tagline }: { tagline?: string }) {
           </linearGradient>
         </defs>
         <rect width="40" height="40" rx="11" fill="url(#logo-g)" />
-        <text x="20" y="27" fontFamily="Arial,sans-serif" fontSize="19" fontWeight="800" fill="#1a1203" textAnchor="middle" letterSpacing="-1">MU</text>
+        <text x="20" y="28" fontFamily="Arial,sans-serif" fontSize="22" fontWeight="800" fill="#1a1203" textAnchor="middle" >U</text>
       </svg>
       <span className="leading-tight">
-        <span className="block font-display text-lg font-bold text-white">Muhammad <span className="text-brand-gold">Uzair</span></span>
+        <span className="block font-display text-lg font-bold text-white"><span className="text-brand-gold">Uzair</span></span>
         {tagline && <span className="block text-xs text-slate-500">{tagline}</span>}
       </span>
     </span>
